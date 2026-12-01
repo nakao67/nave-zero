@@ -1,0 +1,11 @@
+NAVE ZERO - jogo 3D em primeira pessoa, online, no navegador (PC e celular)
+
+Rodar no PC:  instale o Node.js, abra um terminal nesta pasta e rode:
+   npm install
+   node server.js
+Abra http://localhost:3000. Para os amigos entrarem, hospede online (Render:
+Build "npm install", Start "node server.js") ou use um tunel https.
+
+Menu: digite o nome, "Criar sala" (gera um codigo de 5 letras) ou "Entrar" com o codigo.
+Lobby: o anfitriao toca em "Iniciar partida" (ate 10 jogadores).
+PC: clique na tela, WASD anda, mouse olha. Celular: metade esquerda anda, direita olha.
