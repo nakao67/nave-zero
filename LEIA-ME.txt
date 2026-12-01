@@ -1,11 +1,11 @@
-NAVE ZERO - jogo 3D em primeira pessoa, online, no navegador (PC e celular)
+NAVE ZERO - jogo 3D online (PC e celular)
 
-Rodar no PC:  instale o Node.js, abra um terminal nesta pasta e rode:
-   npm install
-   node server.js
-Abra http://localhost:3000. Para os amigos entrarem, hospede online (Render:
-Build "npm install", Start "node server.js") ou use um tunel https.
+Rodar: instale o Node.js, abra o terminal nesta pasta e rode  npm install  e  node server.js
+Abra http://localhost:3000. Para os amigos entrarem, hospede no Render (Build: npm install / Start: node server.js).
 
-Menu: digite o nome, "Criar sala" (gera um codigo de 5 letras) ou "Entrar" com o codigo.
-Lobby: o anfitriao toca em "Iniciar partida" (ate 10 jogadores).
-PC: clique na tela, WASD anda, mouse olha. Celular: metade esquerda anda, direita olha.
+Como jogar: o anfitrião inicia a partida no lobby (ate 10 jogadores). Sorteia-se 1 impostor (2 com 7+ jogadores).
+Tripulantes: facam as tarefas marcadas em amarelo (botao Usar / tecla E). Barra de tarefas no canto.
+Impostor: Matar (Q) perto de alguem, Duto (V) perto das grades no chao, Proximo duto (N). Cooldown de 18 s.
+Camera: va ao console da sala Seguranca (canto superior esquerdo) e use Camera.
+Vitoria: tripulacao completa todas as tarefas ou elimina o impostor; impostores vencem quando igualam a tripulacao viva.
+Solo (1 jogador): todos sao tripulantes, serve para testar tarefas e cameras.
